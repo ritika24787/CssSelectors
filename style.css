@@ -1,0 +1,39 @@
+body{
+    background-color: rgb(250, 172, 154);
+}
+.head{
+    color: darkblue;
+}
+#bglime{
+    color: darkblue;
+    background-color: chartreuse;
+}
+p{
+    color: white;
+    font-size: 20px;
+}
+#para{
+    color: green;
+    font-size: medium;
+}
+span{
+    color: red;
+}
+#pId{
+    font-size: 30px;
+    color: black;
+}
+li:first-child a{
+color: black;
+background-color: aqua;
+}
+li:last-child a{
+    color: white;
+    background-color: blue;
+}
+ol li:nth-child(2){
+    color: blue;
+}
+ol :nth-last-child(3){
+    color: red;
+}
